@@ -22,3 +22,4 @@ langchain_huggingface
 sentence-transformers
 langchain-google-genai 
 langchain-classic
+langchain_groq
